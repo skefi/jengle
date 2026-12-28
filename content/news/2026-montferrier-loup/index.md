@@ -2,7 +2,6 @@
 title: "The wolf, a hidden friend of the forest"
 date: "2026-05-18"
 excerpt: "At the nursery school of Montferrier-sur-Lez, a session to turn the fear of the wolf into curiosity."
-date_label: "2026"
 draft: false
 ---
 

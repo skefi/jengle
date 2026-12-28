@@ -2,7 +2,6 @@
 title: "Le loup, ami caché de la forêt"
 date: "2026-05-18"
 excerpt: "À l’école maternelle de Montferrier-sur-Lez, une animation pour passer de la peur du loup à la curiosité."
-date_label: "2026"
 draft: false
 ---
 
