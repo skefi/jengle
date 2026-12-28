@@ -5,7 +5,7 @@ excerpt: "À l’école maternelle de Montferrier-sur-Lez, une animation pour pa
 draft: false
 ---
 
-Pourquoi le loup fait-il peur ? Est-il méchant, ou a-t-il simplement faim ? À l'école maternelle de Montferrier-sur-Lez, j'ai raconté aux enfants l'histoire vraie du loup : comment les humains l'ont chassé, comment il a disparu, et comment il est revenu.
+Pourquoi le loup fait-il peur ? Est-il méchant, ou a-t-il simplement faim ? À l'école maternelle de Montferrier-sur-Lez, j'ai raconté aux enfants l'histoire du loup : comment les humains l'ont chassé, comment il a disparu, et comment il est revenu.
 
 ![Une piste d'empreintes de loup](featured.jpg)
 

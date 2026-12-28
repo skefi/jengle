@@ -5,7 +5,7 @@ excerpt: "At the nursery school of Montferrier-sur-Lez, a session to turn the fe
 draft: false
 ---
 
-Why are we afraid of the wolf? Is it mean, or is it simply hungry? At the nursery school of Montferrier-sur-Lez, near Montpellier, I told the children the true story of the wolf: how humans hunted it, how it disappeared, and how it came back.
+Why are we afraid of the wolf? Is it mean, or is it simply hungry? At the nursery school of Montferrier-sur-Lez, near Montpellier, I told the children the story of the wolf: how humans hunted it, how it disappeared, and how it came back.
 
 ![A trail of wolf footprints](featured.jpg)
 
