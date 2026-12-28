@@ -2,3 +2,19 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# macOS
+.DS_Store
+
+# Hugo output (rebuilt by GitHub Actions) and lock file
+/public/
+.hugo_build.lock
+
+# Claude / working notes (local only, never pushed)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+MEMORY.md
+tasks.md
+chronologie.md
+_claude/

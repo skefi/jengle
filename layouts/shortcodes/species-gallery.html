@@ -1,0 +1,9 @@
+<div class="flex flex-wrap mv4">
+{{- $fr := eq site.Language.Lang "fr" }}
+{{- range .Page.Resources.Match "species-*" }}
+  {{- $key := .Name | strings.TrimPrefix "species-" | strings.TrimSuffix ".jpg" }}
+  {{- $name := $key | humanize }}
+  {{- if $fr }}{{ $name = index site.Data.species_fr $key }}{{ end }}
+  <figure class="w-50 w-25-ns ma0 pa2 tc"><img src="{{ .RelPermalink }}" alt="{{ if $fr }}Aquarelle, {{ lower $name }}, par Lola Camus{{ else }}Watercolour of a {{ lower $name }}, by Lola Camus{{ end }}" loading="lazy" class="db w-100 br2"><figcaption class="f7 mt1">{{ $name }}</figcaption></figure>
+{{- end }}
+</div>

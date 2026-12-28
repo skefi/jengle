@@ -1,6 +1,7 @@
 baseURL = "/"
 theme = "hugo-apero"
 languageCode = "en"
+defaultContentLanguage = "en"
 title = "JENGLE"
 author = " "
 copyright = "" # set to override the auto generated copyright using org info and now year
@@ -31,9 +32,11 @@ enableEmoji = true
   orgName = "JENGLE"
   orgLocal = ""
   description = " "
-  favicon = "/img/favicon.ico"
-  logo = "/img/blogophonic-mark-dark.png"
-  mainSections = ["blog", "project", "talk"]
+  favicon = "/jengle/img/jengle_favicon.ico"
+  logo = "img/jengle_logo_texte.png"
+  # where "contact us" links point to (used by the contact shortcode)
+  contact_url = "mailto:sonia.kefi@umontpellier.fr"
+  mainSections = ["news", "teachers"]
   navallcaps = true
   # show/hide social icons in site header & footer
   # configure social icons and links below in [[params.social]]
@@ -41,7 +44,7 @@ enableEmoji = true
   socialInFooter = false
   # Default image for social sharing and search engines. 
   # Place image file in `static` folder and specify image name here.
-  sharing_image = "/img/thumbnail_jenga.png"
+  sharing_image = "img/thumbnail_jenga.png"
   # Twitter username (without @). Used when a visitor shares your site on Twitter.
   twitter = "sonia_kefi"
   
@@ -99,34 +102,76 @@ enableEmoji = true
   series = "series"
   tag = "tags"
 
-[menu]
-  # Configure header 
-  [[menu.header]]
+# The site exists in English (index.md) and in French (index.fr.md, next to it).
+[languages]
+[languages.en]
+  languageName = "English"
+  languageCode = "en"
+  weight = 1
+  [[languages.en.menu.header]]
     name = "About"
     title = "About"
     url = "/about/"
     weight = 1
-  [[menu.header]]
+  [[languages.en.menu.header]]
     name = "Resources"
     title = "Resources"
-    url = "/resources/"
+    url = "/teachers/"
     weight = 2
-  [[menu.header]]
-    name = "Activities"
-    title = "Activities"
-    url = "/activities/"
+  [[languages.en.menu.header]]
+    name = "News"
+    title = "News"
+    url = "/news/"
     weight = 3
-    
-  # Configure footer  
-  [[menu.footer]]
+  [[languages.en.menu.header]]
+    name = "Links"
+    title = "Links"
+    url = "/links/"
+    weight = 4
+  [[languages.en.menu.footer]]
     name = "License"
     title = "License"
     url = "/license/"
     weight = 1
-  [[menu.footer]]
+  [[languages.en.menu.footer]]
     name = "Contributors"
     title = "Contributors"
     url = "/contributors/"
+    weight = 2
+
+[languages.fr]
+  languageName = "Français"
+  languageCode = "fr"
+  weight = 2
+  [[languages.fr.menu.header]]
+    name = "À propos"
+    title = "À propos"
+    url = "/fr/about/"
+    weight = 1
+  [[languages.fr.menu.header]]
+    name = "Ressources"
+    title = "Ressources"
+    url = "/fr/teachers/"
+    weight = 2
+  [[languages.fr.menu.header]]
+    name = "Actualités"
+    title = "Actualités"
+    url = "/fr/news/"
+    weight = 3
+  [[languages.fr.menu.header]]
+    name = "Liens"
+    title = "Liens"
+    url = "/fr/links/"
+    weight = 4
+  [[languages.fr.menu.footer]]
+    name = "Licence"
+    title = "Licence"
+    url = "/fr/license/"
+    weight = 1
+  [[languages.fr.menu.footer]]
+    name = "Contributions"
+    title = "Contributions"
+    url = "/fr/contributors/"
     weight = 2
 
 # see https://gohugo.io/about/hugo-and-gdpr/    

@@ -1,0 +1,1 @@
+<a href="{{ site.Params.contact_url }}">{{ .Get 0 | default (cond (eq site.Language.Lang "fr") "contactez-nous" "contact us") }}</a>
